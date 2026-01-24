@@ -1,29 +1,38 @@
-Project Description
-For this term project, our task is to test an application of our choice. We are not required to develop the application; instead, we may test an existing application. The work will be done in groups of 4 students.
+# Black-Box Test Scenarios – Trendyol (JUnit + Selenium)
 
-Requirements
-Application Selection
+This repository contains a black-box testing study for the Trendyol website.
+Test scenarios were designed using common black-box techniques and a subset of them were automated with Selenium.
 
-Choose a web and/or mobile application that consists of multiple pages or windows.
+## Scope
+- Target: Trendyol web application
+- Approach: Black-box testing (no access to source code)
+- Output: Test scenarios + test tables/documentation + automation code
 
-Avoid choosing very simple applications, as this may result in a lower grade.
+## Techniques Used
+- Equivalence Class Partitioning (ECP)
+- Boundary Value Analysis (BVA)
+- Use-Case Analysis
+- Decision Table Testing
 
-Test Case Design
+## Automation
+Automated test cases were implemented using:
+- Java
+- Selenium WebDriver
+- JUnit
 
-Design test cases using the following techniques discussed in the lectures:
+## Repository Structure
+- `/se2226/` → Project files (test scenarios, tables, documentation, and automation code)
+- `README.md` → Project overview and instructions
 
-Equivalence Class Partitioning
+> If you rename folders later, update this section to match the real structure.
 
-Boundary Value Analysis
+## What I Learned
+- Turning requirements/UI flows into test scenarios
+- Designing black-box tests with ECP/BVA/Decision Tables
+- Automating UI tests with Selenium + JUnit
+- Documenting test plans and test cases clearly
 
-Use-Case Analysis
-
-Decision Table Methods
-
-Automation
-
-Automate some or all of the designed test cases.
-
-Deliverables
-
-Test Plan: Prepare a test plan using the provided template and upload it to the "Test Plan" assignment before the deadline.
+## Future Improvements
+- Add a test report output (HTML/Allure)
+- Add Page Object Model (POM) structure
+- Add CI pipeline (GitHub Actions) to run tests automatically
